@@ -8,9 +8,10 @@ const renderAt = (path: string) => {
 }
 
 describe('App routes', () => {
-  it('renders the projects page at /projects', () => {
+  it('renders the projects page at /projects', async () => {
     renderAt('/projects')
-    expect(screen.getByText('Projects coming soon')).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 1, name: 'Projects' })).toBeInTheDocument()
+    expect(await screen.findByRole('group', { name: 'Filter projects by tag' })).toBeInTheDocument()
   })
 
   it('renders the contact page at /contact', () => {
