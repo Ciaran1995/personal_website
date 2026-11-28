@@ -39,6 +39,11 @@ const Header = () => {
                     Certificates
                 </NavLink>
             </div>
+            <div>
+                <NavLink to="/contact" end className="header-element" >
+                    Contact
+                </NavLink>
+            </div>
         </div>
     </div>
     )
