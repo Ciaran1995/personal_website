@@ -1,4 +1,4 @@
-import ProjectGrid from "../projects/ProjectGrid";
+import ProjectGrid, { ProjectGridSkeleton } from "../projects/ProjectGrid";
 import { LinkButton } from "../ui/Button";
 import type { Project } from "../../types";
 import styles from "./FeaturedProjects.module.css";
@@ -6,9 +6,12 @@ import styles from "./FeaturedProjects.module.css";
 type FeaturedProjectsProps = {
     projects: Project[];
     limit?: number;
+    loading?: boolean;
 };
 
-const FeaturedProjects = ({ projects, limit = 3 }: FeaturedProjectsProps) => {
+const FeaturedProjects = ({ projects, limit = 3, loading = false }: FeaturedProjectsProps) => {
+    if (loading) return <ProjectGridSkeleton count={limit} />;
+
     const featured = projects.filter(project => project.featured).slice(0, limit);
     if (featured.length === 0) return null;
 
