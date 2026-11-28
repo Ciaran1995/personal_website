@@ -1,8 +1,9 @@
-import linkedinIcon from "./src/assets/images/icon-logo-linkedin.png";
-import githubIcon from "./src/assets/images/github-mark.png";
-import youtubeIcon from "./src/assets/images/icon-logo-youtube.png";
+import linkedinIcon from "../assets/images/icon-logo-linkedin.png";
+import githubIcon from "../assets/images/github-mark.png";
+import youtubeIcon from "../assets/images/icon-logo-youtube.png";
+import type { SocialLink } from "../types";
 
-const socials = [
+const socials: SocialLink[] = [
     {
         "imagehref": linkedinIcon,
         "link": "",

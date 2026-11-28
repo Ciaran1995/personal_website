@@ -6,7 +6,8 @@ import AboutMePage from './pages/AboutMePage';
 import ProjectsPage from './pages/ProjectsPage';
 import ContactPage from './pages/ContactPage';
 import Header from "./components/Header"
-import interests from "../interests"
+import interests from "./data/interests"
+import profile from "./data/profile"
 import javascriptCertificateImage from "./assets/images/certificates/CertificateOfCompletion_JavaScript_Essential_Training.png"
 
 const certificate = {
@@ -25,8 +26,8 @@ const HomePage = () => {
             
             <div className="homepage-bio-content">
               <div className="bio-introduction">
-                <h1>Hi! I'm Ciarán</h1>
-                <h2>I'm a senior data scientist with a Ph.D. in theoretical physics from the University of Nottingham.</h2>
+                <h1>Hi! I'm {profile.firstName}</h1>
+                <h2>{profile.bio}</h2>
 
               </div>
               <div className="homepage-quick-links">
@@ -78,7 +79,7 @@ function App() {
           <Route path="/" element={<HomePage />} />
           <Route path="/certificates" element={<CertificatesPage certificate={certificate}/>} />
           <Route path="/cv" element={<CVPage />} />
-          <Route path="/about-me" element={<AboutMePage />} />
+          <Route path="/about" element={<AboutMePage />} />
           <Route path="/projects" element={<ProjectsPage />} />
           <Route path="/contact" element={<ContactPage />} />
         </Routes>

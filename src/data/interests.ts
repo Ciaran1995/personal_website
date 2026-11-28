@@ -1,4 +1,6 @@
-const interests = [
+import type { Interest } from "../types";
+
+const interests: Interest[] = [
     {
         "title": "title1",
         "info": "I am interested in X",

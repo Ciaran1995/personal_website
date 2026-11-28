@@ -1,7 +1,4 @@
-export type CertificateData = {
-    image: string;
-    url: string;
-};
+import type { CertificateData } from "../types";
 
 type CertificateProps = {
     certificate: CertificateData;
