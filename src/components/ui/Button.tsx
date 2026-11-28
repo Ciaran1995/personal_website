@@ -1,4 +1,4 @@
-import type { ButtonHTMLAttributes, ReactNode } from "react";
+import type { ComponentPropsWithRef, ReactNode } from "react";
 import { Link } from "react-router-dom";
 import ExternalLink from "./ExternalLink";
 import styles from "./Button.module.css";
@@ -8,7 +8,7 @@ export type ButtonVariant = "primary" | "secondary" | "ghost";
 const buttonClasses = (variant: ButtonVariant, className?: string) =>
     [styles.button, styles[variant], className].filter(Boolean).join(" ");
 
-type ButtonProps = ButtonHTMLAttributes<HTMLButtonElement> & {
+type ButtonProps = ComponentPropsWithRef<"button"> & {
     variant?: ButtonVariant;
 };
 
