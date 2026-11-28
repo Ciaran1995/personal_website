@@ -1,0 +1,40 @@
+.intro {
+  display: grid;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+@media (min-width: 768px) {
+  .intro {
+    grid-template-columns: minmax(200px, 1fr) 2fr;
+    gap: var(--space-7);
+  }
+}
+
+.portrait {
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+}
+
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: var(--border-width) dashed var(--color-border);
+  background: var(--color-accent-soft);
+  color: var(--color-accent);
+  font-family: var(--font-mono);
+  font-size: var(--text-4xl);
+  font-weight: var(--weight-bold);
+}
+
+.text {
+  font-size: var(--text-lg);
+}
+
+.text > :last-child {
+  margin-bottom: 0;
+}

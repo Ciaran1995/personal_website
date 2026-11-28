@@ -31,6 +31,7 @@ export type Profile = {
     bio: string;
     email: string;
     location: string;
+    portrait?: string;
 };
 
 export type ProjectStatus = "in-progress" | "complete" | "archived";
