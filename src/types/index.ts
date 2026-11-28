@@ -5,9 +5,10 @@ export type Interest = {
 };
 
 export type SocialLink = {
+    label: string;
     imagehref: string;
+    darkImagehref?: string;
     link: string;
-    altDesc: string;
     display: boolean;
 };
 
