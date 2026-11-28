@@ -1,7 +1,7 @@
 export type Interest = {
     title: string;
     info: string;
-    icon: string;
+    icon?: string;
 };
 
 export type SocialLink = {
