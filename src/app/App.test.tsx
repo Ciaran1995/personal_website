@@ -17,7 +17,8 @@ describe('App routes', () => {
 
   it('renders the contact page at /contact', () => {
     renderAt('/contact')
-    expect(screen.getByText('Contact me coming soon')).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 1, name: 'Say hello' })).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /@/ })).toHaveAttribute('href', expect.stringMatching(/^mailto:/))
   })
 
   it('renders the about page at /about and marks it active in the main nav', () => {
