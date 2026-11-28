@@ -1,13 +1,11 @@
 import Card from "../ui/Card";
 import type { Now } from "../../types";
+import { formatMonth } from "../../utils/formatMonth";
 import styles from "./NowCard.module.css";
 
 type NowCardProps = {
     now: Now;
 };
-
-const formatMonth = (isoDate: string) =>
-    new Date(isoDate).toLocaleDateString("en-GB", { month: "long", year: "numeric" });
 
 const NowCard = ({ now }: NowCardProps) => (
     <Card className={styles.card}>
