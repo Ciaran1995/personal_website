@@ -1,4 +1,4 @@
-import { Link, NavLink, BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { NavLink, BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import './App.css'
 import CertificatesPage from "./pages/CertificatesPage"
 import CVPage from './pages/CVPage';
@@ -15,7 +15,6 @@ const certificate = {
 };
 
 const HomePage = () => {
-  const example = "can do something here";
   return (
     <>
       <div className="homepage">

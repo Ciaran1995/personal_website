@@ -1,0 +1,20 @@
+import { describe, expect, it } from 'vitest'
+import { render, screen } from '@testing-library/react'
+import App from './App'
+
+const renderAt = (path: string) => {
+  window.history.pushState({}, '', path)
+  render(<App />)
+}
+
+describe('App routes', () => {
+  it('renders the projects page at /projects', () => {
+    renderAt('/projects')
+    expect(screen.getByText('Projects coming soon')).toBeInTheDocument()
+  })
+
+  it('renders the contact page at /contact', () => {
+    renderAt('/contact')
+    expect(screen.getByText('Contact me coming soon')).toBeInTheDocument()
+  })
+})

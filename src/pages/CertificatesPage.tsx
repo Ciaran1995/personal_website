@@ -5,7 +5,6 @@ type CertificatesPageProps = {
 };
 
 const CertificatesPage = ({ certificate }: CertificatesPageProps) => {
-  const example = "can do something here";
   return (
     <div>
       <Certificate certificate={certificate}/>
