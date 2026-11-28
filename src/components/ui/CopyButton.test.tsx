@@ -17,14 +17,15 @@ describe("CopyButton", () => {
     it("reports failure and resets to the original label", async () => {
         vi.useFakeTimers({ shouldAdvanceTime: true });
         const user = userEvent.setup({ advanceTimers: vi.advanceTimersByTime });
-        vi.spyOn(navigator.clipboard, "writeText").mockRejectedValue(new Error("blocked"));
+        const writeText = vi.spyOn(navigator.clipboard, "writeText").mockRejectedValue(new Error("blocked"));
         render(<CopyButton text="me@example.com" label="Copy email" />);
 
         await user.click(screen.getByRole("button", { name: "Copy email" }));
-        expect(screen.getByRole("button", { name: "Couldn't copy" })).toBeInTheDocument();
+        expect(await screen.findByRole("button", { name: "Couldn't copy" })).toBeInTheDocument();
 
         act(() => vi.advanceTimersByTime(2000));
         expect(screen.getByRole("button", { name: "Copy email" })).toBeInTheDocument();
         vi.useRealTimers();
+        writeText.mockRestore();
     });
 });
