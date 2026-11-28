@@ -2,6 +2,7 @@ import { NavLink } from "react-router-dom";
 import '../App.css'
 import navigation from "../data/navigation";
 import profile from "../data/profile";
+import ThemeToggle from "../layout/ThemeToggle";
 
 
 const Header = () => {
@@ -23,6 +24,7 @@ const Header = () => {
                     </NavLink>
                 </div>
             ))}
+            <ThemeToggle />
         </div>
     </div>
     )
