@@ -1,5 +1,7 @@
 import { NavLink } from "react-router-dom";
 import '../App.css'
+import navigation from "../data/navigation";
+import profile from "../data/profile";
 
 
 const Header = () => {
@@ -7,43 +9,20 @@ const Header = () => {
     <div className= "header">
         <div className="header-title">
             <NavLink to="/" end className="header-element" >
-                    CM
+                    {profile.initials}
             </NavLink>
             <NavLink to="/" end className="header-element" >
-                    Ciaran McDonnell
+                    {profile.name}
             </NavLink>
         </div>
         <div className="header-nav-bar">
-            <div>
-                <NavLink to="/" end className="header-element" >
-                    Home
-                </NavLink>
-            </div>
-            <div>
-                <NavLink to="/about-me" end className="header-element" >
-                    About
-                </NavLink>
-            </div>
-            <div>
-                <NavLink to="/cv" end className="header-element" >
-                    CV
-                </NavLink>
-            </div>
-            <div>
-                <NavLink to="/projects" end className="header-element" >
-                    Projects
-                </NavLink>
-            </div>
-            <div>
-                <NavLink to="/certificates" end className="header-element" >
-                    Certificates
-                </NavLink>
-            </div>
-            <div>
-                <NavLink to="/contact" end className="header-element" >
-                    Contact
-                </NavLink>
-            </div>
+            {navigation.filter(item => item.showInNav).map(item => (
+                <div key={item.path}>
+                    <NavLink to={item.path} end className="header-element" >
+                        {item.label}
+                    </NavLink>
+                </div>
+            ))}
         </div>
     </div>
     )

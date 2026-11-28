@@ -17,4 +17,10 @@ describe('App routes', () => {
     renderAt('/contact')
     expect(screen.getByText('Contact me coming soon')).toBeInTheDocument()
   })
+
+  it('renders the about page at /about and links to it from the header', () => {
+    renderAt('/about')
+    expect(screen.getByText('About me coming soon')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'About' })).toHaveAttribute('href', '/about')
+  })
 })

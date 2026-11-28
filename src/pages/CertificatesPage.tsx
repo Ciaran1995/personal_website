@@ -1,4 +1,5 @@
-import Certificate, { type CertificateData } from "../components/Certificate"
+import Certificate from "../components/Certificate"
+import type { CertificateData } from "../types"
 
 type CertificatesPageProps = {
   certificate: CertificateData;
