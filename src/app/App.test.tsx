@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { render, screen, within } from '@testing-library/react'
+import userEvent from '@testing-library/user-event'
 import App from './App'
 
 const renderAt = (path: string) => {
@@ -32,6 +33,16 @@ describe('App routes', () => {
     renderAt('/cv')
     expect(screen.getByRole('banner')).toBeInTheDocument()
     expect(screen.getByRole('contentinfo')).toBeInTheDocument()
+  })
+
+  it('switches the certificates page between grid and wall views', async () => {
+    renderAt('/certificates')
+    expect(screen.getByRole('heading', { level: 2, name: 'React Essential Training' })).toBeInTheDocument()
+
+    await userEvent.click(screen.getByRole('button', { name: 'Wall' }))
+    expect(screen.getByRole('button', { name: 'Wall' })).toHaveAttribute('aria-pressed', 'true')
+    expect(screen.queryByRole('heading', { name: 'React Essential Training' })).not.toBeInTheDocument()
+    expect(screen.getByRole('link', { name: /React Essential Training/ })).toBeInTheDocument()
   })
 
   it('renders the not found page for unknown paths', () => {
