@@ -1,0 +1,26 @@
+.list {
+  max-width: 46rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  padding: var(--space-4) 0;
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.item:first-child {
+  padding-top: 0;
+}
+
+.title {
+  margin: 0 0 var(--space-1);
+  font-weight: var(--weight-bold);
+}
+
+.meta {
+  margin: 0;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
