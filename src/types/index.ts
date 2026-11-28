@@ -63,3 +63,9 @@ export type CtaLink = {
     to: string;
     variant?: "primary" | "secondary" | "ghost";
 };
+
+export type JourneyStep = {
+    period: string;
+    title: string;
+    description: string;
+};
