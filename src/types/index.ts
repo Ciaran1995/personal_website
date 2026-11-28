@@ -13,8 +13,13 @@ export type SocialLink = {
 };
 
 export type CertificateData = {
+    title: string;
+    issuer: string;
+    completed: string;
+    skills: string[];
     image: string;
-    url: string;
+    url?: string;
+    file?: string;
 };
 
 export type NavItem = {
