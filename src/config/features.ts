@@ -4,5 +4,5 @@ type Features = {
 };
 
 export const features: Features = {
-    cvAssistant: false,
+    cvAssistant: true,
 };
