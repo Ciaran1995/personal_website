@@ -131,3 +131,17 @@ export type Cv = {
     publications: Publication[];
     skills: SkillGroup[];
 };
+
+export type AvailabilityStatus = "open" | "limited" | "closed";
+
+export type Availability = {
+    status: AvailabilityStatus;
+    headline: string;
+    openTo: string[];
+};
+
+export type ContactDetails = {
+    timeZone: string;
+    responseTime: string;
+    availability: Availability;
+};
