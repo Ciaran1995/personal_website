@@ -46,3 +46,13 @@ export type Project = {
     repoUrl?: string;
     demoUrl?: string;
 };
+
+export type NowItem = {
+    label: string;
+    text: string;
+};
+
+export type Now = {
+    updated: string;
+    items: NowItem[];
+};
