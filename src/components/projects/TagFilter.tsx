@@ -21,10 +21,12 @@ const TagFilter = ({ tags, selected, onChange }: TagFilterProps) => {
     );
 
     return (
-        <ul className={styles.filter} role="group" aria-label="Filter projects by tag">
-            {chip("All", null)}
-            {tags.map(tag => chip(tag, tag))}
-        </ul>
+        <div role="group" aria-label="Filter projects by tag">
+            <ul className={styles.filter}>
+                {chip("All", null)}
+                {tags.map(tag => chip(tag, tag))}
+            </ul>
+        </div>
     );
 };
 
