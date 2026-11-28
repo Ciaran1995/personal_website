@@ -86,3 +86,43 @@ export type Book = {
     note: string;
     url?: string;
 };
+
+export type CvExperience = {
+    role: string;
+    organisation: string;
+    period: string;
+    location?: string;
+    highlights: string[];
+    tags?: string[];
+};
+
+export type CvEducation = {
+    qualification: string;
+    institution: string;
+    period: string;
+    details?: string;
+    link?: { label: string; url: string };
+};
+
+export type Publication = {
+    title: string;
+    authors: string;
+    venue: string;
+    year: number;
+    url?: string;
+};
+
+export type SkillGroup = {
+    name: string;
+    skills: string[];
+};
+
+export type Cv = {
+    updated: string;
+    summary: string;
+    pdfUrl?: string;
+    experience: CvExperience[];
+    education: CvEducation[];
+    publications: Publication[];
+    skills: SkillGroup[];
+};
