@@ -32,3 +32,17 @@ export type Profile = {
     email: string;
     location: string;
 };
+
+export type ProjectStatus = "in-progress" | "complete" | "archived";
+
+export type Project = {
+    slug: string;
+    title: string;
+    summary: string;
+    tags: string[];
+    status: ProjectStatus;
+    featured: boolean;
+    image?: string;
+    repoUrl?: string;
+    demoUrl?: string;
+};
