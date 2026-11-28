@@ -20,7 +20,7 @@ describe('App routes', () => {
 
   it('renders the about page at /about and marks it active in the main nav', () => {
     renderAt('/about')
-    expect(screen.getByText('About me coming soon')).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 1, name: 'About me' })).toBeInTheDocument()
     const mainNav = screen.getByRole('navigation', { name: 'Main' })
     const aboutLink = within(mainNav).getByRole('link', { name: 'About' })
     expect(aboutLink).toHaveAttribute('href', '/about')
