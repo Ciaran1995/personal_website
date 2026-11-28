@@ -1,0 +1,47 @@
+.card {
+  height: 100%;
+}
+
+.label {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.email {
+  display: inline-block;
+  font-size: clamp(var(--text-xl), 4vw, var(--text-2xl));
+  font-weight: var(--weight-bold);
+  word-break: break-word;
+}
+
+.actions {
+  margin-top: var(--space-4);
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: var(--space-4);
+  margin: var(--space-6) 0 0;
+  padding-top: var(--space-5);
+  border-top: var(--border-width) solid var(--color-border);
+}
+
+.details dt {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.details dd {
+  margin: 0;
+}
+
+.note {
+  margin: var(--space-5) 0 0;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
