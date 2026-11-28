@@ -1,19 +1,3 @@
-#root {
-  width: 100%;
-  height: 100vh;
-  margin: 0 auto;
-  /* padding: 2rem; */
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-}
-
-.global-page {
-  width: 66%;
-  height: 100%;
-}
-
 /* .homepage {
   display: flex;
   direction: col;
@@ -24,36 +8,6 @@
   border: solid 2px red;
   flex-grow: 2;
   background-image: url("./assets/images/pi_dots_autumn.png");
-}
-
-.header {
-  padding: 1rem 1rem;
-  background: var(--color-surface);
-  border-bottom: var(--border-width) solid var(--color-border);
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  /* gap:2rem; */
-}
-
-.header-title {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.header-nav-bar {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 2rem;
-
-}
-
-.header-nav-bar .header-element {
-  color: var(--color-text);
 }
 
 .homepage-bio {

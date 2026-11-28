@@ -1,0 +1,90 @@
+/* Breakpoint matches NavBar.module.css */
+@media (min-width: 768px) {
+  .mobileNav {
+    display: none;
+  }
+}
+
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: transparent;
+}
+
+.bars,
+.bars::before,
+.bars::after {
+  display: block;
+  width: 1rem;
+  height: 2px;
+  border-radius: var(--radius-pill);
+  background: var(--color-text);
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+
+.bars {
+  position: relative;
+}
+
+.bars::before,
+.bars::after {
+  content: "";
+  position: absolute;
+  left: 0;
+}
+
+.bars::before {
+  top: -5px;
+}
+
+.bars::after {
+  top: 5px;
+}
+
+.barsOpen {
+  background: transparent;
+}
+
+.barsOpen::before {
+  transform: translateY(5px) rotate(45deg);
+}
+
+.barsOpen::after {
+  transform: translateY(-5px) rotate(-45deg);
+}
+
+.panel {
+  position: absolute;
+  top: var(--header-height);
+  left: 0;
+  right: 0;
+  padding: var(--space-3) var(--page-gutter) var(--space-5);
+  background: var(--color-bg);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.link {
+  display: block;
+  padding: var(--space-3) 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-lg);
+}
+
+.link:hover,
+.active {
+  color: var(--color-accent);
+}

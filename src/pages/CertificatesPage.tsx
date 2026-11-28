@@ -1,18 +1,14 @@
 import Certificate from "../components/Certificate"
-import type { CertificateData } from "../types"
+import certificates from "../data/certificates"
 
-type CertificatesPageProps = {
-  certificate: CertificateData;
-};
-
-const CertificatesPage = ({ certificate }: CertificatesPageProps) => {
+const CertificatesPage = () => {
   return (
     <div>
-      <Certificate certificate={certificate}/>
+      {certificates.map(certificate => (
+        <Certificate key={certificate.url} certificate={certificate}/>
+      ))}
     </div>
   );
 }
 
 export default CertificatesPage;
-
-
