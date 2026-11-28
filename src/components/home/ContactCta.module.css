@@ -1,0 +1,21 @@
+.band {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: var(--space-8) var(--space-5);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  font-size: var(--text-3xl);
+}
+
+.text {
+  max-width: 32rem;
+  margin: var(--space-3) 0 var(--space-5);
+  color: var(--color-text-muted);
+}
