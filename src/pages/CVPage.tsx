@@ -6,7 +6,9 @@ import ExperienceTimeline from "../components/cv/ExperienceTimeline";
 import EducationTimeline from "../components/cv/EducationTimeline";
 import PublicationList from "../components/cv/PublicationList";
 import SkillGroups from "../components/cv/SkillGroups";
+import CvAssistantLauncher from "../components/cv/assistant/CvAssistantLauncher";
 import cv from "../data/cv";
+import { features } from "../config/features";
 import { formatMonth } from "../utils/formatMonth";
 
 const CVPage = () => (
@@ -32,6 +34,7 @@ const CVPage = () => (
     <Section title="Skills" eyebrow="Toolkit">
       <SkillGroups groups={cv.skills} />
     </Section>
+    {features.cvAssistant && <CvAssistantLauncher />}
   </>
 );
 
