@@ -1,4 +1,4 @@
-import ProjectCard from "../projects/ProjectCard";
+import ProjectGrid from "../projects/ProjectGrid";
 import { LinkButton } from "../ui/Button";
 import type { Project } from "../../types";
 import styles from "./FeaturedProjects.module.css";
@@ -14,13 +14,7 @@ const FeaturedProjects = ({ projects, limit = 3 }: FeaturedProjectsProps) => {
 
     return (
         <div>
-            <ul className={styles.grid}>
-                {featured.map(project => (
-                    <li key={project.slug}>
-                        <ProjectCard project={project} />
-                    </li>
-                ))}
-            </ul>
+            <ProjectGrid projects={featured} />
             <div className={styles.more}>
                 <LinkButton to="/projects" variant="ghost">All projects →</LinkButton>
             </div>
