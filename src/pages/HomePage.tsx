@@ -1,59 +1,31 @@
-import { NavLink } from 'react-router-dom';
-import '../App.css'
-import interests from "../data/interests"
-import profile from "../data/profile"
+import Hero from "../components/home/Hero";
+import InterestGrid from "../components/home/InterestGrid";
+import FeaturedProjects from "../components/home/FeaturedProjects";
+import NowCard from "../components/home/NowCard";
+import ContactCta from "../components/home/ContactCta";
+import Section from "../components/ui/Section";
+import PiDotsDivider from "../components/ui/PiDotsDivider";
+import profile from "../data/profile";
+import interests from "../data/interests";
+import projects from "../data/projects";
+import now from "../data/now";
+import { contactCta, heroActions } from "../data/home";
 
-const HomePage = () => {
-  return (
-    <>
-      <div className="homepage">
-        <div className="homepage-body">
-          <div className="homepage-bio">
-            
-            <div className="homepage-bio-content">
-              <div className="bio-introduction">
-                <h1>Hi! I'm {profile.firstName}</h1>
-                <h2>{profile.bio}</h2>
-
-              </div>
-              <div className="homepage-quick-links">
-                  <NavLink to="/cv" end className="cv-link" >
-                        View my CV
-                  </NavLink>
-                  <NavLink to="/certificates" end className="certificate-link" >
-                        View my certificates
-                  </NavLink>
-
-              </div>
-  
-            </div>
-            
-            
-          </div>
-          <div>
-          <div className="homepage-interests">
-          <div>
-              <h2>What I do</h2>
-          </div>
-          <div className="what-i-do">
-            
-            {interests.map(i => (
-              <div key={i.title} id={i.title} className="interests-card">
-                <p>{i.icon}</p>
-                <p>{i.title}</p>
-                <p>{i.info}</p>
-
-              </div>
-            ))}
-                
-          </div>
-          </div>
-        </div>
-      </div>
-
-      </div>
-      </>
-  );
-}
+const HomePage = () => (
+  <>
+    <Hero profile={profile} actions={heroActions} />
+    <Section title="What I do" eyebrow="Focus">
+      <InterestGrid interests={interests} />
+    </Section>
+    <Section title="Featured projects" eyebrow="Selected work">
+      <FeaturedProjects projects={projects} />
+    </Section>
+    <Section title="Now" eyebrow="Currently">
+      <NowCard now={now} />
+    </Section>
+    <PiDotsDivider />
+    <ContactCta {...contactCta} />
+  </>
+);
 
 export default HomePage;
