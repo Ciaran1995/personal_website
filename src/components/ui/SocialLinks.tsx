@@ -1,5 +1,6 @@
 import defaultSocials from "../../data/socials";
 import type { SocialLink } from "../../types";
+import { visibleSocials } from "../../utils/socials";
 import ExternalLink from "./ExternalLink";
 import styles from "./SocialLinks.module.css";
 
@@ -9,7 +10,7 @@ type SocialLinksProps = {
 };
 
 const SocialLinks = ({ variant = "compact", links = defaultSocials }: SocialLinksProps) => {
-    const visible = links.filter(social => social.display && social.link);
+    const visible = visibleSocials(links);
     if (visible.length === 0) return null;
 
     return (
