@@ -74,3 +74,8 @@ export type Principle = {
     title: string;
     description: string;
 };
+
+export type Hobby = {
+    title: string;
+    description: string;
+};

@@ -1,5 +1,5 @@
 // Content for the About page. TODO: replace placeholders.
-import type { JourneyStep, Principle } from "../types";
+import type { Hobby, JourneyStep, Principle } from "../types";
 
 export const aboutIntro: string[] = [
     "A few paragraphs introducing yourself: who you are, what you do day to day, and what drives you.",
@@ -38,4 +38,11 @@ export const principles: Principle[] = [
         title: "Principle three",
         description: "A short description of a value or habit that shapes how you work.",
     },
+];
+
+export const hobbies: Hobby[] = [
+    { title: "Hobby one", description: "A line about something you enjoy outside work." },
+    { title: "Hobby two", description: "A line about something you enjoy outside work." },
+    { title: "Hobby three", description: "A line about something you enjoy outside work." },
+    { title: "Hobby four", description: "A line about something you enjoy outside work." },
 ];
