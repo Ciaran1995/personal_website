@@ -79,3 +79,10 @@ export type Hobby = {
     title: string;
     description: string;
 };
+
+export type Book = {
+    title: string;
+    author: string;
+    note: string;
+    url?: string;
+};
