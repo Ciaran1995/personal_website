@@ -1,0 +1,7 @@
+.summary {
+  max-width: 46rem;
+  margin: 0;
+  padding-left: var(--space-5);
+  border-left: 3px solid var(--color-accent);
+  font-size: var(--text-lg);
+}
