@@ -1,0 +1,24 @@
+/*
+ * Pi dots faded into a soft circle. As with PiDotsDivider, blend modes hide
+ * the image's white background in both themes.
+ */
+.art {
+  width: 100%;
+  max-width: 420px;
+  aspect-ratio: 1;
+  margin-inline: auto;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  mix-blend-mode: multiply;
+  mask-image: radial-gradient(circle, black 40%, transparent 70%);
+  -webkit-mask-image: radial-gradient(circle, black 40%, transparent 70%);
+}
+
+:global([data-theme="dark"]) .image {
+  filter: invert(1) hue-rotate(180deg);
+  mix-blend-mode: screen;
+}

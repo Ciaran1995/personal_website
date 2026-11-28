@@ -56,3 +56,9 @@ export type Now = {
     updated: string;
     items: NowItem[];
 };
+
+export type CtaLink = {
+    label: string;
+    to: string;
+    variant?: "primary" | "secondary" | "ghost";
+};
