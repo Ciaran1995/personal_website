@@ -1,14 +1,16 @@
-import { useState, navigate } from 'react'
 import { Link, NavLink, BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import './App.css'
 import CertificatesPage from "./pages/CertificatesPage"
 import CVPage from './pages/CVPage';
 import AboutMePage from './pages/AboutMePage';
+import ProjectsPage from './pages/ProjectsPage';
+import ContactPage from './pages/ContactPage';
 import Header from "./components/Header"
 import interests from "../interests"
+import javascriptCertificateImage from "./assets/images/certificates/CertificateOfCompletion_JavaScript_Essential_Training.png"
 
 const certificate = {
-    image: "CertificateOfCompletion_JavaScript_Essential_Training.png",
+    image: javascriptCertificateImage,
     url: "https://www.linkedin.com/learning/certificates/2930027f19e72ec8dc698401599851bce7bbd0ca60419dfca2db24aad6df0417?trk=share_certificate"
 };
 
@@ -70,8 +72,6 @@ const HomePage = () => {
 
 
 function App() {
-  const [count, setCount] = useState(0)
-
    return (
     <Router>
       <div className="global-page">
@@ -80,6 +80,8 @@ function App() {
           <Route path="/certificates" element={<CertificatesPage certificate={certificate}/>} />
           <Route path="/cv" element={<CVPage />} />
           <Route path="/about-me" element={<AboutMePage />} />
+          <Route path="/projects" element={<ProjectsPage />} />
+          <Route path="/contact" element={<ContactPage />} />
         </Routes>
       </div>
     </Router>

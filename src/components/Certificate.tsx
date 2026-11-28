@@ -1,10 +1,17 @@
+export type CertificateData = {
+    image: string;
+    url: string;
+};
 
+type CertificateProps = {
+    certificate: CertificateData;
+};
 
-const Certificate = ({certificate}) => {
+const Certificate = ({ certificate }: CertificateProps) => {
     return (
     <div className = "certificate-container">
         <a href = {certificate.url} target="_blank">
-        <img className = "certificate" src = {`src/assets/images/certificates/${certificate.image}`}/>
+        <img className = "certificate" src = {certificate.image}/>
         </a>
     </div>
     )

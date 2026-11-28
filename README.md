@@ -7,7 +7,7 @@ When completed the site will be found at [https://ciaranmcdonnell.com/](ciaranmc
 
 ## Development Details
 ### Frontend 
-The frontend is a single-page application built with [React](https://react.dev/) and written in TypeScript. Client-side routing between pages (Home, CV, Certificates, About Me) is handled by [React Router](https://reactrouter.com/).
+The frontend is a single-page application built with [React](https://react.dev/) and written in TypeScript. Client-side routing between pages (Home, CV, Certificates, About Me, Projects, Contact) is handled by [React Router](https://reactrouter.com/).
 
 The project uses [Vite](https://vite.dev/) as its build tool.
 

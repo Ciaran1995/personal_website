@@ -1,7 +1,10 @@
-import Certificate from "../components/Certificate"
+import Certificate, { type CertificateData } from "../components/Certificate"
 
+type CertificatesPageProps = {
+  certificate: CertificateData;
+};
 
-const CertificatesPage = ({ certificate }) => {
+const CertificatesPage = ({ certificate }: CertificatesPageProps) => {
   const example = "can do something here";
   return (
     <div>
